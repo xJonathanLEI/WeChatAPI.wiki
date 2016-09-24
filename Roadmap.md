@@ -24,7 +24,9 @@ In Web WeChat, users can start a group chat and add new members to the chat.
 - [ ] Group chat management
 
 # Others
+WeChatAPI sends HTTP requests that are as simple as possible so as to save effort, meaning many headers or even web form data are missing. It work as of this writing. But it is theoretically possible for Tecent (the company that runs WeChat) to detect the usage of this very API. It's our goal to achieve 100% emulation.
 - [ ] Official account articles
+- [ ] Better emulation
 
 # Refining
 - [ ] Clearer and cleaner code comments / structures
