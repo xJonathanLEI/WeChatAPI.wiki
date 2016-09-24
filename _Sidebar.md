@@ -3,3 +3,4 @@
 
 ### Documentation
 * [Overview](https://github.com/xJonathanLEI/WeChatAPI/wiki/Overview)
+* [Documentation](https://github.com/xJonathanLEI/WeChatAPI/wiki/Documentation)
